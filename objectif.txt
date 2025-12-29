@@ -1,0 +1,5 @@
+on vas applique poo (class, obj , encapsulation , heritage , abstraction , polymorphisem )
+l integration des libraries (tkinter,  turtle)
+cahier de charge : une appliquation costomise pour dessiner 
+                    en tant que utilisateur je choisi la forme que je vais dessiner
+                    apres je choisie les sises
